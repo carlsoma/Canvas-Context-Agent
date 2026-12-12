@@ -223,6 +223,16 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Personal Info
-canvas_access_token.txt
-Class Content/
-Context Files/ 
+course_config.txt
+
+# Keep Class Content/ folder, ignore its contents
+Class Content/*
+!Class Content/.gitkeep
+
+# Keep Context Files/ folder, ignore its contents besides assets folder
+Context Files/*
+!Context Files/.gitkeep
+
+!Context Files/assets/
+Context Files/assets/*
+!Context Files/assets/.gitkeep

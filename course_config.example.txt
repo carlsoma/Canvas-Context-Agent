@@ -1,0 +1,20 @@
+SCHOOL_NAME=University of Example
+COURSE_NAME=Introduction to Cybersecurity
+COURSE_CODE=CS 101
+CANVAS_BASE_URL=https://example.instructure.com (example needs to be replace with your schools individual domain, can be found by looking at the canvas URL for your school)
+CANVAS_COURSE_ID=123  (this can be left blank the agent will fill in after initial course fetch)
+CANVAS_ACCESS_TOKEN=abc123 (this needs to be filled in if you want the agent to be able to access canvas, look below for a more detailed description of how to find this)
+
+=== Make sure to edit the course_config.txt file not this one, the agent doesn't read this file ===
+
+Finding your Canvas Access Token
+1. Open your school's Canvas
+2. Click your photo or initials in the top of the sidebar
+3. Once in there will be a list of with things like Notifications, Profile, Files, and Settings
+4. Click Settings
+5. In Settings scroll down until you see Approved Integrations
+6. Click the "+ New Access Token" button
+7. Give the Access Token a name and a expiration date if it asks for one
+8. A pop-up displaying the access token will appear copy the access token and paste it above
+(Optional: Regenerate Token) If you clicked out of the pop-up before copying the Token you can hit 
+           the details button of your token in the Approved Integrations Table and hit Regenerate where you can then copy the token 

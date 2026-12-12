@@ -1,6 +1,6 @@
 # Course Context Agent (`AGENTS.md` Template)
 
-A lightweight, token-efficient AI study and project assistant template for any college course.
+A lightweight, token-efficient AI study and project assistant template for any college course, created by Matthew Carlson
 
 Instead of feeding an AI agent dozens of slides and PDFs on every prompt, this setup uses a **tiered context architecture** defined in `AGENTS.md` so your agent stays grounded in your actual course materials, avoids hallucinations, and keeps token usage low.
 

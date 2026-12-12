@@ -219,6 +219,8 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
+#Author: Matthew Carlson
+
 # Streamlit
 .streamlit/secrets.toml
 

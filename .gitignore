@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal Info
+canvas_access_token.txt
+Class Content/
+Context Files/ 
